@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🔧 Conserta Tech
 
-## Getting Started
+Landing page moderna e responsiva para uma loja de conserto de celulares e computadores. Desenvolvida com foco em conversão, apresentando os serviços, diferenciais e depoimentos da loja, além de um canal direto de contato via WhatsApp.
 
-First, run the development server:
+## 🚀 Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🔗 [Acesse o projeto online](#) <!-- substitua pelo link do deploy (Vercel) -->
+
+## 📸 Preview
+
+<!-- Adicione um print ou GIF da landing page aqui -->
+<!-- ![preview](public/preview.png) -->
+
+## ✨ Funcionalidades
+
+- **Hero section** com vídeo de fundo apresentando a loja
+- **Seção de diferenciais** destacando os pontos fortes do negócio
+- **Sobre a loja** com informações institucionais
+- **Serviços** oferecidos (conserto de celulares, computadores, etc.)
+- **Depoimentos** de clientes
+- **CTA final** para conversão
+- **Botão flutuante de WhatsApp** para contato rápido
+- **Animações on-scroll** com AOS (Animate On Scroll)
+- **Configuração centralizada** dos dados da loja (`site-config.ts`), facilitando manutenção e reuso
+
+## 🛠️ Tecnologias
+
+- [Next.js](https://nextjs.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [AOS](https://michalsnik.github.io/aos/) — animações de scroll
+- [ESLint](https://eslint.org/) + [Prettier](https://prettier.io/)
+
+## 📁 Estrutura do projeto
+
+```
+src/
+├── app/
+│   ├── page.tsx          # Página inicial (composição das seções)
+│   ├── layout.tsx        # Layout raiz
+│   └── globals.css       # Estilos globais
+├── components/
+│   ├── Header.tsx
+│   ├── Hero.tsx
+│   ├── Diferenciais.tsx
+│   ├── SobreLoja.tsx
+│   ├── Servicos.tsx
+│   ├── Depoimentos.tsx
+│   ├── CTAFinal.tsx
+│   ├── Footer.tsx
+│   ├── WhatsAppButtonFloat.tsx
+│   └── WhatsAppCTA.tsx
+├── data/
+│   └── site-config.ts    # Dados e textos da loja (fonte única de verdade)
+└── lib/
+    └── AosInit.tsx        # Inicialização das animações AOS
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ⚙️ Como rodar o projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/conserta-tech.git
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Entre na pasta
+cd conserta-tech
 
-## Learn More
+# Instale as dependências
+npm install
 
-To learn more about Next.js, take a look at the following resources:
+# Rode em ambiente de desenvolvimento
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Acesse [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📝 Configuração
 
-## Deploy on Vercel
+Todos os textos, contatos e dados da loja (nome, WhatsApp, serviços, depoimentos, etc.) ficam centralizados em `src/data/site-config.ts`. Para adaptar a landing page a outra loja, basta editar esse arquivo — sem precisar mexer nos componentes.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Licença
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto está sob a licença MIT. Sinta-se livre para usar como referência.
+
+---
+
+Desenvolvido por [Adriano](https://github.com/seu-usuario) 🚀
